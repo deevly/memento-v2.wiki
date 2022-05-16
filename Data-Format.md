@@ -47,7 +47,8 @@ resolved된 키워드를 저장하기 위한 테이블
 ```
 - id
 - user
-- name
+- keyword
+- GUID
 ```
 
 ### solution URL 
