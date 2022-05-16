@@ -56,5 +56,5 @@ resolved keyword의 solution url을 저장하기 위한 테이블
 ```
 - id
 - URL
-- fid (resolved keyword)
+- fid (resolved keyword's `id`)
 ```
