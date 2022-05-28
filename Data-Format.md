@@ -1,4 +1,5 @@
 ## Chrome Extension
+
 ```json
 {
     user: user,
@@ -12,11 +13,13 @@
 ## Kafka
 
 ### Topic
+
 - `stackOverflow`
 - `github`
 - `others`
 
 ### Payload Format
+
 ```
 val user: String,
 val keyword: String,
@@ -29,6 +32,7 @@ val siteDomain: SiteDomain
 ---
 
 ## Opensearch Index Format
+
 ```
 - user
 - url
@@ -40,10 +44,12 @@ val siteDomain: SiteDomain
 
 ---
 
-## MySQL
+## ~~MySQL~~
 
 ### resolved keyword
+
 resolved된 키워드를 저장하기 위한 테이블
+
 ```
 - id
 - user
@@ -51,8 +57,10 @@ resolved된 키워드를 저장하기 위한 테이블
 - GUID
 ```
 
-### solution URL 
+### solution URL
+
 resolved keyword의 solution url을 저장하기 위한 테이블
+
 ```
 - id
 - URL
